@@ -120,6 +120,14 @@ main:focus {
   outline: none;
 }
 
+#catalog-title {
+  scroll-margin-top: 96px;
+}
+
+#catalog-title:focus {
+  outline: none;
+}
+
 .hero :focus-visible,
 .page-hero :focus-visible,
 .site-header :focus-visible,
